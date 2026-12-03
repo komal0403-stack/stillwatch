@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sample-fs-1002",
+    "time": "2026-12-02T10:02:00Z",
+    "kind": "file_sample",
+    "host": "fs-prod-01",
+    "renames": 164,
+    "writeMiB": 202
+  },
+  {
+    "id": "sample-auth-1003",
+    "time": "2026-12-02T10:03:00Z",
+    "kind": "auth_sample",
+    "host": "replica-02",
+    "actor": "svc-backup-admin",
+    "targets": [
+      "files-a",
+      "archive-b",
+      "records-a",
+      "files-b"
+    ]
+  }
+]
