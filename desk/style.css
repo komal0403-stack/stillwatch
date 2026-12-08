@@ -1,4 +1,4 @@
-@font-face{font-family:Inter;src:url("/desk/Inter.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url("/stillwatch/desk/Inter.woff2") format("woff2");font-style:normal;font-weight:100 900;font-display:swap}
 :root{
   color-scheme:light;
   --page:#f5f6f3;--ink:#1c2d28;--muted:#59695e;--line:#d7dfd6;--panel:#fff;
