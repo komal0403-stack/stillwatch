@@ -1,9 +1,14 @@
 # Stillwatch
-A single-operator incident-response workspace for two synthetic ransomware cases. Run locally with Node.js 22.13 or newer. No npm install or API keys are required.
+A single-operator incident-response workspace for two synthetic ransomware cases.
+
+[Open the live Stillwatch dashboard](https://komal0403-stack.github.io/stillwatch/)
+
+## Run locally
+Run with Node.js 22.13 or newer. No npm install or API keys are required.
 ```
 node server.mjs
 ```
-Open http://127.0.0.1:4173. SQLite stores decisions in data/. Use STILLWATCH_DATA to select another directory. Run the workflow checks with node tests/workflow.mjs.
+Open the address printed in your terminal. SQLite stores decisions in data/. Use STILLWATCH_DATA to select another directory. Run the workflow checks with node tests/workflow.mjs.
 
 ## Client walkthrough
 1. Open the topology and inspect the file server. In Signal explorer inspect the correlated privilege and lateral-access events and mark one reviewed.
